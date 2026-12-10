@@ -1,18 +1,3 @@
--- =====================================================================
--- TrailShop - query collection (Week 48)
--- Run after trailshop_final.sql:
---   psql -U postgres -d trailshop_final -f trailshop_queries.sql
---
--- Required techniques and where they are used:
---   multi-table joins (3+ tables) ... Q1, Q2, Q6, Q12
---   GROUP BY and HAVING ............. Q3, Q4
---   subqueries (correlated: Q6, Q11) . Q5, Q6, Q11
---   CTE ............................. Q7
---   CASE expressions ................ Q8
---   set operations .................. Q9, Q10
--- =====================================================================
-
-
 -- Q1. Order lines with customer, product and line total (4 tables).
 --     Shows who bought what, and the price that was paid at the time.
 SELECT o.order_id,
